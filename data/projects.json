@@ -49,12 +49,12 @@
     "repo": "agentic-sdlc-playbook",
     "title": "Aveto",
     "color": "green",
-    "summary": "The AI-native SDLC you can install: 28 specialist agents in Claude Code take a plain-language request to a tested, security-reviewed pull request, with named approvals at every gate.",
+    "summary": "An AI software factory you can verify. You approve one plan; 29 specialist agents build, test, review and security-check the change, then hand you a pull request with a record of every decision. Runs in Claude Code today.",
     "tags": [
       "Claude Code",
       "Agentic SDLC"
     ],
-    "label": "AGENTIC WORKFLOW",
+    "label": "AI SOFTWARE FACTORY",
     "links": [
       {
         "text": "Visit Aveto",

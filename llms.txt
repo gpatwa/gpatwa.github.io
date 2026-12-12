@@ -1,0 +1,17 @@
+# Gopal Patwa
+
+> Data and agentic AI product builder. Turns data and agentic AI into products people can verify. Previously led data and search engineering at Rubrik, PlayStation, and StubHub/eBay.
+
+## Products
+
+- [Social Intelligence](https://signals.koraiq.dev): turns live YouTube and X signals into reviewed recommendations and controlled experiments.
+- [KoraIQ](https://analytics.koraiq.dev): governed natural-language analytics. Every answer carries its SQL and says whether it is certified. Pilot stage.
+- [Aveto](https://aveto.dev): an AI software factory you can verify. A person approves one plan; 29 specialist agents take the change to a reviewed pull request. Runs in Claude Code.
+- [HR Time-off Agent](https://github.com/gpatwa/hr-timeoff-agent): an agent that recommends but cannot approve.
+- [Multi-Agent Eval](https://eval.aveto.dev): compares Claude, GPT, Gemini, and GLM on the same tasks.
+- [KavachIQ](https://kavachiq.com): Microsoft 365 data protection and recovery.
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/gopalpatwa)
+- [GitHub](https://github.com/gpatwa)

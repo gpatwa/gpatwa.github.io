@@ -22,7 +22,13 @@
         "href": "repo"
       }
     ],
-    "featured": true
+    "featured": true,
+    "steps": [
+      "What is changing?",
+      "What should we do?",
+      "Did it work?",
+      "What did we learn?"
+    ]
   },
   {
     "repo": "agentic-data-analytics",
@@ -93,7 +99,8 @@
         "text": "Source code",
         "href": "repo"
       }
-    ]
+    ],
+    "label": "AI EVALUATION"
   },
   {
     "repo": "agent-data-observability",

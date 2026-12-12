@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 
 const OWNER = "gpatwa";
 // Entries with "hidden": true stay in the data file but are not rendered or checked.
+// Entries with "private": true are rendered but not looked up (give them non-repo links).
 const projects = JSON.parse(readFileSync("data/projects.json", "utf8")).filter((p) => !p.hidden);
 const headers = { Accept: "application/vnd.github+json", "User-Agent": "sync-projects" };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
@@ -11,7 +12,9 @@ if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITH
 const esc = (s) => s.replace(/&/g, "&amp;");
 const problems = [];
 
-async function repoInfo(repo) {
+async function repoInfo(repo, isPrivate) {
+  // Private repos are not visible to the workflow token; skip the lookup.
+  if (isPrivate) return null;
   const res = await fetch(`https://api.github.com/repos/${OWNER}/${repo}`, { headers });
   if (!res.ok) { problems.push(`${repo}: GitHub API ${res.status}`); return null; }
   const info = await res.json();
@@ -34,7 +37,7 @@ function card(p, i, info) {
   return `<article class="${cls}"><div class="project-top"><span>${label}</span><b>●</b></div>${body}<div class="project-actions">${linkHtml}</div></article>`;
 }
 
-const infos = await Promise.all(projects.map((p) => repoInfo(p.repo)));
+const infos = await Promise.all(projects.map((p) => repoInfo(p.repo, p.private)));
 const block = projects.map((p, i) => "      " + card(p, i, infos[i])).join("\n");
 
 const html = readFileSync("index.html", "utf8");

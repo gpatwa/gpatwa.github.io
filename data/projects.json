@@ -22,7 +22,13 @@
         "href": "repo"
       }
     ],
-    "featured": true
+    "featured": true,
+    "steps": [
+      "What is changing?",
+      "What should we do?",
+      "Did it work?",
+      "What did we learn?"
+    ]
   },
   {
     "repo": "agentic-data-analytics",
@@ -64,6 +70,17 @@
     "private": true
   },
   {
+    "repo": "agentic-search-discovery",
+    "title": "Search & Discovery",
+    "color": "pink",
+    "label": "PILOT PRODUCT",
+    "summary": "<strong>Search you can measure and steer.</strong> Load a product catalogue, then search it by keyword or by hybrid keyword and vector ranking. Teams pin, boost, and hide results, a person approves each suggested rewrite, and ranking is tested on public benchmarks.",
+    "tags": [
+      "OpenSearch",
+      "Hybrid search"
+    ]
+  },
+  {
     "repo": "hr-timeoff-agent",
     "title": "HR Time-off Agent",
     "color": "cyan",
@@ -93,7 +110,8 @@
         "text": "Source code",
         "href": "repo"
       }
-    ]
+    ],
+    "label": "AI EVALUATION"
   },
   {
     "repo": "agent-data-observability",

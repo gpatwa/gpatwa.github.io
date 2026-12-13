@@ -31,10 +31,11 @@ function card(p, i, info) {
   const links = p.links ?? [{ text: "View source", href: "repo" }];
   const cls = ["project", p.color, p.extraClass, p.featured && "featured"].filter(Boolean).join(" ");
   const label = p.label ? `${n} · ${p.label}` : n;
+  const steps = p.steps ? `<ol class="steps">${p.steps.map((t) => `<li>${esc(t)}</li>`).join("")}</ol>` : "";
   const linkHtml = links
     .map((l, j) => `<a class="${j === 0 ? "project-link" : "project-repo"}" href="${l.href === "repo" ? repoUrl : l.href}" target="_blank" rel="noreferrer">${esc(l.text)} <span>↗</span></a>`)
     .join("");
-  return `<article class="${cls}"><div class="project-top"><span>${label}</span><b>●</b></div>${body}<div class="project-actions">${linkHtml}</div></article>`;
+  return `<article class="${cls}"><div class="project-top"><span>${label}</span></div>${body}${steps}<div class="project-actions">${linkHtml}</div></article>`;
 }
 
 const infos = await Promise.all(projects.map((p) => repoInfo(p.repo, p.private)));

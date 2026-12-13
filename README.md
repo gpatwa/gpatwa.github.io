@@ -1,6 +1,6 @@
 # gpatwa.github.io
 
-Personal site for Gopal Patwa — a static page (`index.html` + `styles.css`) served by GitHub Pages at https://gpatwa.github.io.
+Personal site for Gopal Patwa — a static page (`index.html` + `styles.css`) served by GitHub Pages at https://gpatwa.koraiq.dev.
 
 ## Making changes
 

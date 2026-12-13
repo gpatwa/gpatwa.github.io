@@ -34,9 +34,10 @@
     "repo": "agentic-data-analytics",
     "title": "KoraIQ",
     "color": "violet",
-    "summary": "<strong>Agentic analytics you can trust.</strong> Ask business questions in plain language. Every answer carries its SQL and says whether it is certified: standard answers run one validated, read-only query, and certified answers are compiled from definitions a person approved.",
+    "summary": "<strong>Agentic analytics you can trust.</strong> Answers built on your certified business ontology: the metrics, dimensions, and relationships your data team approved. AI interprets the question, policy checks run before anything executes, and every answer carries an evidence record.",
     "tags": [
       "Agentic analytics",
+      "Business ontology",
       "MCP"
     ],
     "label": "PILOT PRODUCT",

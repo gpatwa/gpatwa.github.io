@@ -15,7 +15,7 @@
     "links": [
       {
         "text": "Live product",
-        "href": "https://social-intelligence-signals.gopalpatwa.chatgpt.site"
+        "href": "https://signals.koraiq.dev"
       },
       {
         "text": "Source code",
@@ -26,22 +26,22 @@
   },
   {
     "repo": "agentic-data-analytics",
-    "title": "Compass",
+    "title": "KoraIQ",
     "color": "violet",
-    "summary": "<strong>Agentic analytics you can trust.</strong> Ask business questions in plain language and get answers from certified metrics, with the SQL and evidence behind each number. The model never writes SQL, and risky queries pause for a named reviewer. Also includes Resolution Intelligence, which turns support tickets and knowledge into cited playbooks with human-approved actions.",
+    "summary": "<strong>Agentic analytics you can trust.</strong> Ask business questions in plain language. Every answer carries its SQL and says whether it is certified: standard answers run one validated, read-only query, and certified answers are compiled from definitions a person approved.",
     "tags": [
       "Agentic analytics",
-      "LangGraph"
+      "MCP"
     ],
     "label": "PILOT PRODUCT",
     "links": [
       {
-        "text": "Source code",
-        "href": "repo"
+        "text": "Visit KoraIQ",
+        "href": "https://analytics.koraiq.dev"
       },
       {
-        "text": "Resolution Intelligence",
-        "href": "https://github.com/gpatwa/agentic-resolution-intelligence"
+        "text": "Source code",
+        "href": "repo"
       }
     ]
   },
@@ -79,7 +79,7 @@
     "repo": "multi-agent-eval",
     "title": "Multi-Agent Eval",
     "color": "amber",
-    "summary": "Choose your model vendor with evidence: a self-hosted harness comparing Claude, GPT, and Gemini on your own support tickets and policy, with independent judges, guardrail gates, and a cost and latency scorecard.",
+    "summary": "Choose your model vendor with evidence: a self-hosted harness comparing Claude, GPT, Gemini, and GLM on your own support tickets and policy, with independent judges, guardrail gates, and a cost and latency scorecard.",
     "tags": [
       "Evaluation",
       "LLM-as-judge"

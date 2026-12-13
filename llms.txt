@@ -1,6 +1,6 @@
 # Gopal Patwa
 
-> Data and agentic AI product builder. Turns data and agentic AI into products people can verify. Previously led data and search engineering at Rubrik, PlayStation, and StubHub/eBay.
+> Data and agentic AI product builder. Turns data and agentic AI into enterprise products. Previously led data and search engineering at Rubrik, PlayStation, and StubHub/eBay.
 
 ## Products
 

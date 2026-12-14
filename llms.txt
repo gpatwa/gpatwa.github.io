@@ -2,6 +2,12 @@
 
 > Data and agentic AI product builder. Turns data and agentic AI into enterprise products. Previously led data and search engineering at Rubrik, PlayStation, and StubHub/eBay.
 
+## Direction
+
+- Proven: two decades building data foundations at scale (search, real-time data, analytics) at Rubrik, PlayStation and StubHub/eBay.
+- Now: data and agentic AI products, live or in pilot, that show their evidence and keep a person in charge.
+- Next: taking these products from pilot to everyday use, turning foundational enterprise data into measurable business impact.
+
 ## Products
 
 - [Social Intelligence](https://signals.koraiq.dev): turns live YouTube and X signals into reviewed recommendations and controlled experiments.

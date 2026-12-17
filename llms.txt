@@ -12,7 +12,7 @@
 
 - [Social Intelligence](https://signals.koraiq.dev): turns live YouTube and X signals into reviewed recommendations and controlled experiments.
 - [KoraIQ](https://analytics.koraiq.dev): governed agentic analytics that answers from a certified business ontology, with policy checks before anything runs and evidence for every answer. Pilot stage.
-- [Aveto](https://aveto.dev): an AI software factory you can verify. A person approves one plan; 29 specialist agents take the change to a reviewed pull request. Runs in Claude Code.
+- [Aveto](https://aveto.dev): a personal AI software factory you can verify. A person approves one plan; 29 specialist agents take the change to a reviewed pull request. Runs in Claude Code.
 - [Search & Discovery](https://github.com/gpatwa/agentic-search-discovery): keyword and hybrid product search over OpenSearch, with merchandising rules and benchmark results.
 - [HR Time-off Agent](https://github.com/gpatwa/hr-timeoff-agent): an agent that recommends but cannot approve.
 - [Multi-Agent Eval](https://eval.aveto.dev): compares Claude, GPT, Gemini, and GLM on the same tasks.

@@ -56,7 +56,7 @@
     "repo": "agentic-sdlc-playbook",
     "title": "Aveto",
     "color": "green",
-    "summary": "An AI software factory you can verify. You approve one plan; 29 specialist agents build, test, review and security-check the change, then hand you a pull request with a record of every decision. Runs in Claude Code today.",
+    "summary": "A personal AI software factory you can verify. You approve one plan; 29 specialist agents build, test, review and security-check the change, then hand you a pull request with a record of every decision. Runs in Claude Code today.",
     "tags": [
       "Claude Code",
       "Agentic SDLC"

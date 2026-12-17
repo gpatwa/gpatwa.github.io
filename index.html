@@ -32,12 +32,14 @@
       <p class="hero-copy">Analytics built on a certified business ontology, agents that can&rsquo;t approve their own work, and a personal AI software factory that records every decision. Before this, I led data and search engineering at Rubrik, PlayStation, and StubHub/eBay.</p>
       <div class="actions"><a class="button primary" href="#work">See the work <span>&darr;</span></a><a class="button secondary" href="https://www.linkedin.com/in/gopalpatwa" target="_blank" rel="noreferrer">Talk to me <span>&nearr;</span></a></div>
     </div>
-    <aside class="now" aria-label="Selected work">
+    <aside class="now story" aria-label="Selected work">
       <p class="kicker">SELECTED WORK</p>
-      <a href="https://signals.koraiq.dev" target="_blank" rel="noreferrer"><b>Social Intelligence</b><span>Governed decisions from live social signals</span><i>&nearr;</i></a>
-      <a href="https://analytics.koraiq.dev" target="_blank" rel="noreferrer"><b>KoraIQ</b><span>Answers from your certified business ontology, with evidence behind every number</span><i>&nearr;</i></a>
-      <a href="https://aveto.dev" target="_blank" rel="noreferrer"><b>Aveto</b><span>A personal AI software factory you can verify: one approved plan, a reviewed pull request</span><i>&nearr;</i></a>
-      <a href="https://github.com/gpatwa/hr-timeoff-agent" target="_blank" rel="noreferrer"><b>HR Time-off Agent</b><span>Recommends, but only a named human can approve</span><i>&nearr;</i></a>
+      <p class="story-lede">AI does the work. A person makes the call. The evidence stays.</p>
+      <div class="story-tabs" role="tablist" aria-label="Products"><button type="button" role="tab" id="t-si" aria-controls="p-si" aria-selected="true" tabindex="0">Social</button><button type="button" role="tab" id="t-kq" aria-controls="p-kq" aria-selected="false" tabindex="-1">KoraIQ</button><button type="button" role="tab" id="t-av" aria-controls="p-av" aria-selected="false" tabindex="-1">Aveto</button><button type="button" role="tab" id="t-hr" aria-controls="p-hr" aria-selected="false" tabindex="-1">HR Agent</button></div>
+      <div class="story-panel" role="tabpanel" id="p-si" aria-labelledby="t-si"><h3>Social Intelligence</h3><p>Social momentum, turned into tested decisions.</p><ol class="flow"><li class="data"><em>Data</em>Live YouTube and X signals</li><li class="ai"><em>AI</em>Evidence mapped to a recommendation</li><li class="person"><em>Person</em>A person approves it</li><li class="record"><em>Record</em>A controlled test measures the lift</li></ol><a href="https://signals.koraiq.dev" target="_blank" rel="noreferrer">Visit Social Intelligence <span>&nearr;</span></a></div>
+      <div class="story-panel" role="tabpanel" id="p-kq" aria-labelledby="t-kq"><h3>KoraIQ</h3><p>Answers your data team can stand behind.</p><ol class="flow"><li class="person"><em>Person</em>Ask a question in plain English</li><li class="ai"><em>AI</em>Mapped to your certified ontology</li><li class="check"><em>Check</em>Policy checks; risky queries wait for review</li><li class="record"><em>Record</em>The answer ships with its evidence</li></ol><a href="https://analytics.koraiq.dev" target="_blank" rel="noreferrer">Visit KoraIQ <span>&nearr;</span></a></div>
+      <div class="story-panel" role="tabpanel" id="p-av" aria-labelledby="t-av"><h3>Aveto</h3><p>A personal AI software factory you can verify.</p><ol class="flow"><li class="person"><em>Person</em>You approve one plan</li><li class="ai"><em>AI</em>29 agents specify, build and test</li><li class="check"><em>Check</em>Independent review, QA and security</li><li class="person"><em>Person</em>A pull request; the merge is yours</li></ol><a href="https://aveto.dev" target="_blank" rel="noreferrer">Visit Aveto <span>&nearr;</span></a></div>
+      <div class="story-panel" role="tabpanel" id="p-hr" aria-labelledby="t-hr"><h3>HR Time-off Agent</h3><p>Recommends, but cannot approve.</p><ol class="flow"><li class="person"><em>Person</em>An employee asks for time off</li><li class="ai"><em>AI</em>Policy in code; the agent recommends</li><li class="person"><em>Person</em>Waits until a named human decides</li><li class="record"><em>Record</em>A hash-chained evidence trail</li></ol><a href="https://github.com/gpatwa/hr-timeoff-agent" target="_blank" rel="noreferrer">View the source <span>&nearr;</span></a></div>
     </aside>
   </section>
 
@@ -89,5 +91,14 @@
   <section class="cta shell"><p class="kicker">LET&rsquo;S TALK</p><h2>Building something<br>with <em>data and AI?</em></h2><p>Interested in the products, a partnership, or a conversation about enterprise AI&mdash;message me on LinkedIn, or browse the code first.</p><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/gopalpatwa" target="_blank" rel="noreferrer">Message me on LinkedIn <span>↗</span></a><a class="button secondary" href="https://github.com/gpatwa" target="_blank" rel="noreferrer">Explore GitHub <span>↗</span></a></div></section>
   <footer class="shell"><a class="brand" href="#top"><span>GP</span> Gopal Patwa</a><p>Building intelligent systems. Scaling enterprise outcomes.</p><p>© 2026 · Updated <time id="updated" datetime="2026-10-16">Oct 16, 2026</time></p></footer>
 </main>
+<script>
+(()=>{const box=document.querySelector('.story');if(!box)return;const tabs=[...box.querySelectorAll('[role=tab]')],panels=[...box.querySelectorAll('[role=tabpanel]')];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;let i=0,timer=null,paused=false;
+function show(n,focus){i=(n+tabs.length)%tabs.length;tabs.forEach((t,j)=>{const on=j===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1});panels.forEach((p,j)=>{p.hidden=j!==i});if(focus)tabs[i].focus();box.classList.remove('play');void box.offsetWidth;box.classList.add('play')}
+function run(){clearInterval(timer);if(!still&&!paused)timer=setInterval(()=>show(i+1),7000)}
+box.classList.add('js');tabs.forEach((t,j)=>{t.addEventListener('click',()=>{show(j);paused=true;run()});t.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();show(i+d,true);paused=true;run()}})});
+box.addEventListener('mouseenter',()=>{paused=true;run()});box.addEventListener('mouseleave',()=>{paused=false;run()});box.addEventListener('focusin',()=>{paused=true;run()});
+show(0);run()})();
+</script>
 </body>
 </html>
